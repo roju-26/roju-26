@@ -1,14 +1,10 @@
 
-<!-- ===== ANIMATED HEADER ===== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:4B2995,100:8B5CF6&height=220&section=header&text=Hello%20World!&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20GitHub%20Profile&descSize=18&descAlignY=55" width="100%" />
-
-<!-- ===== TYPING ANIMATION ===== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:4B2995,100:8B5CF6&height=220&section=header&text=Hello,%20I'm%20Roja!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Engineer&descSize=20&descAlignY=58" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%F0%9F%8E%93;Aspiring+Cybersecurity+Specialist+%F0%9F%94%90;Exploring+Artificial+Intelligence+%F0%9F%A4%96;DSA+%7C+Web+Development+%7C+Problem+Solving;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer+%F0%9F%9A%80;Building+Real-World+Applications+%F0%9F%92%BB;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Learning+DSA+%26+Problem+Solving+%F0%9F%A7%A0;Turning+Ideas+Into+Working+Software+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,92 +15,101 @@
 
 ---
 
-<!-- ===== ABOUT ME ===== -->
+## 👋 About Me
 
-## 👨‍💻 About Me
+I'm a Computer Science Engineering student passionate about becoming a skilled Software Engineer.
 
-- 🎓 Computer Science Engineering student.
-- 🔐 Interested in Cybersecurity and ethical hacking.
+- 💻 Interested in software development and problem solving.
+- 🚀 Enjoy building practical applications and learning by doing.
+- 🧠 Strengthening my Data Structures and Algorithms knowledge.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Practicing Data Structures and Algorithms.
-- 🌐 Learning Web Development and building projects.
-- 🚀 Believe in learning by building and experimenting.
-- 🎯 Working towards becoming a skilled software professional.
+- 🌐 Learning full-stack web development.
+- 📚 Always curious to learn new technologies and improve my coding skills.
+
+My goal is to become a good software engineer who can design, develop and solve real-world problems through technology.
 
 ---
 
-<!-- ===== CURRENT FOCUS ===== -->
+## 🌱 What I'm Currently Learning
 
-## 🌱 Currently Exploring
-
-<table>
-<tr>
-<td width="50%">
-
-- 🔐 Cybersecurity
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-
-</td>
-<td width="50%">
-
-- 📚 Data Structures & Algorithms
-- 🌐 Web Development
-- 🛠️ Real-world Projects
-
-</td>
-</tr>
-</table>
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Python and Java
+- Full-Stack Web Development
+- Artificial Intelligence and Machine Learning
+- Database Management Systems
+- Software Development Practices
 
 ---
 
-<!-- ===== TECH STACK ===== -->
-
-## 🛠️ Tech Stack & Tools
+## 🛠️ Languages & Technologies
 
 ### Programming Languages
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=c,python,java,js" />
 </p>
 
-### Web Development & Database
+### Web Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,mysql" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express" />
 </p>
 
-### Tools & Platforms
+### Database & Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux" />
+</p>
+
+### Currently Exploring
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" />
 </p>
 
 ---
-
-<!-- ===== PROJECTS ===== -->
 
 ## 🚀 Featured Projects
 
-### 1. Student Result Management System
+### 💰 Expense Tracker
 
-A project focused on managing student records, marks, grades and academic results.
+A full-stack expense management application that helps users add, edit, delete, search and categorize their expenses.
 
-**Technologies:** JavaScript, Node.js, Express, MySQL
+**Tech Stack:** HTML, CSS, JavaScript, Node.js, Express.js, MySQL
 
-[🔗 View Project](https://github.com/roju-26/student-result-management)
-
-### 2. RouteWise – Last-Mile Route Optimization
-
-A project focused on optimizing delivery routes and vehicle assignments.
-
-**Technologies:** Python, Google OR-Tools
-
-[🔗 View Project](https://github.com/roju-26/Routewise)
+[View Repository →](https://github.com/roju-26/expense-tracker)
 
 ---
 
-<!-- ===== GITHUB STATISTICS ===== -->
+### 🚚 RouteWise – Last-Mile Route Optimization
+
+A project focused on optimizing delivery routes, assigning vehicles and predicting late-delivery risks.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Streamlit, OR-Tools
+
+[View Repository →](https://github.com/roju-26/Routewise)
+
+---
+
+### 🎓 Smart Campus Assistant
+
+A smart productivity and academic assistant project designed to help college students.
+
+**Focus:** Academic productivity and student assistance.
+
+[View Repository →](https://github.com/roju-26/smart_campus_assisstant)
+
+---
+
+### 🧮 Python Mini Projects
+
+A collection of beginner-friendly programming projects that help strengthen Python fundamentals and logical thinking.
+
+- [Simple Calculator](https://github.com/roju-26/simple-calculator.)
+- [English to Kannada Translator](https://github.com/roju-26/translator-using-python-eng-to-kan-)
+
+---
 
 ## 📊 GitHub Statistics
 
@@ -128,9 +133,7 @@ A project focused on optimizing delivery routes and vehicle assignments.
 
 ---
 
-<!-- ===== CONTRIBUTION SNAKE ===== -->
-
-## 🐍 My Contribution Graph
+## 🐍 Contribution Graph
 
 <div align="center">
 
@@ -140,14 +143,16 @@ A project focused on optimizing delivery routes and vehicle assignments.
 
 ---
 
-<!-- ===== CONNECT ===== -->
-
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/roju-26">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/roja-m-patel286/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -156,7 +161,7 @@ A project focused on optimizing delivery routes and vehicle assignments.
 
 <div align="center">
 
-### ✨ "Consistency beats perfection. Keep learning, keep building."
+### 💜 "Great software is built one problem, one solution, and one improvement at a time."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4B2995,100:0B1026&height=120&section=footer" width="100%" />
 
