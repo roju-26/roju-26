@@ -113,11 +113,16 @@ A collection of beginner-friendly programming projects that help strengthen Pyth
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=roju-26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=A78BFA&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github" />
+<img src="github-metrics.svg" width="100%" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roju-26&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=A78BFA&text_color=E2E8F0" />
+<br/>
+
+<img src="github-languages.svg" width="80%" alt="Programming Languages"/>
 
 </div>
 
