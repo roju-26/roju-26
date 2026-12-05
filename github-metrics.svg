@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250">
+  <rect width="900" height="250" rx="18" fill="#0b1026"/>
+  <text x="35" y="48" fill="#a78bfa" font-size="25" font-weight="bold">GitHub Statistics</text>
+  <g fill="#e2e8f0" font-family="Arial" text-anchor="middle">
+    <text x="150" y="115" font-size="38" font-weight="bold">10</text>
+    <text x="150" y="150" font-size="17">Public Repositories</text>
+    <text x="375" y="115" font-size="38" font-weight="bold">1</text>
+    <text x="375" y="150" font-size="17">Followers</text>
+    <text x="600" y="115" font-size="38" font-weight="bold">0</text>
+    <text x="600" y="150" font-size="17">Total Stars</text>
+    <text x="790" y="115" font-size="38" font-weight="bold">0</text>
+    <text x="790" y="150" font-size="17">Forks</text>
+  </g>
+  <text x="35" y="215" fill="#a78bfa" font-size="14">github.com/roju-26</text>
+</svg>
