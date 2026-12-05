@@ -1,0 +1,107 @@
+
+name: Generate GitHub Statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate statistics cards
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const fs = require('fs');
+            const username = 'roju-26';
+
+            const { data: user } =
+              await github.rest.users.getByUsername({ username });
+
+            const repos = await github.paginate(
+              github.rest.repos.listForUser,
+              { username, per_page: 100, type: 'owner' }
+            );
+
+            const stars = repos.reduce(
+              (sum, repo) => sum + repo.stargazers_count, 0
+            );
+
+            const forks = repos.reduce(
+              (sum, repo) => sum + repo.forks_count, 0
+            );
+
+            const languages = {};
+            for (const repo of repos) {
+              if (repo.language) {
+                languages[repo.language] =
+                  (languages[repo.language] || 0) + 1;
+              }
+            }
+
+            const topLanguages = Object.entries(languages)
+              .sort((a, b) => b[1] - a[1])
+              .slice(0, 8);
+
+            const purple = '#a78bfa';
+            const navy = '#0b1026';
+            const text = '#e2e8f0';
+
+            const stats = `
+            <svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250">
+              <rect width="900" height="250" rx="18" fill="${navy}"/>
+              <text x="35" y="48" fill="${purple}" font-size="25" font-weight="bold">GitHub Statistics</text>
+              <g fill="${text}" font-family="Arial" text-anchor="middle">
+                <text x="150" y="115" font-size="38" font-weight="bold">${user.public_repos}</text>
+                <text x="150" y="150" font-size="17">Public Repositories</text>
+                <text x="375" y="115" font-size="38" font-weight="bold">${user.followers}</text>
+                <text x="375" y="150" font-size="17">Followers</text>
+                <text x="600" y="115" font-size="38" font-weight="bold">${stars}</text>
+                <text x="600" y="150" font-size="17">Total Stars</text>
+                <text x="790" y="115" font-size="38" font-weight="bold">${forks}</text>
+                <text x="790" y="150" font-size="17">Forks</text>
+              </g>
+              <text x="35" y="215" fill="${purple}" font-size="14">github.com/${username}</text>
+            </svg>`;
+
+            const escapeXml = s => s.replace(/[&<>"']/g, c => ({
+              '&': '&amp;', '<': '&lt;', '>': '&gt;',
+              '"': '&quot;', "'": '&apos;'
+            })[c]);
+
+            const rows = topLanguages.map(([name, count], i) => `
+              <text x="45" y="${90 + i * 27}" fill="${text}" font-size="16">${escapeXml(name)}</text>
+              <rect x="250" y="${74 + i * 27}" width="500" height="13" rx="6" fill="#252b45"/>
+              <rect x="250" y="${74 + i * 27}" width="${500 * count / Math.max(...topLanguages.map(x => x[1]))}" height="13" rx="6" fill="${purple}"/>
+              <text x="780" y="${90 + i * 27}" fill="${text}" font-size="15">${count} repos</text>
+            `).join('');
+
+            const languageSvg = `
+            <svg xmlns="http://www.w3.org/2000/svg" width="900" height="${Math.max(150, 115 + topLanguages.length * 27)}">
+              <rect width="900" height="100%" rx="18" fill="${navy}"/>
+              <text x="35" y="45" fill="${purple}" font-size="25" font-weight="bold">Top Languages</text>
+              ${rows}
+            </svg>`;
+
+            fs.writeFileSync('github-metrics.svg', stats);
+            fs.writeFileSync('github-languages.svg', languageSvg);
+
+      - name: Publish statistics cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg github-languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub statistics cards"
+            git push
+          fi
