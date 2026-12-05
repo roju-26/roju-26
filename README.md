@@ -116,13 +116,14 @@ A collection of beginner-friendly programming projects that help strengthen Pyth
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
 <img src="github-metrics.svg" width="100%" alt="GitHub Statistics"/>
 
 <br/>
 
-<img src="github-languages.svg" width="80%" alt="Programming Languages"/>
+<img src="github-languages.svg" width="85%" alt="Top Programming Languages"/>
 
 </div>
 
