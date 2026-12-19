@@ -6,16 +6,16 @@
   <text x="45" y="90" fill="#e2e8f0" font-size="16">Python</text>
   <rect x="250" y="74" width="500" height="13" rx="6" fill="#252b45"/>
   <rect x="250" y="74" width="500" height="13" rx="6" fill="#a78bfa"/>
-  <text x="780" y="90" fill="#e2e8f0" font-size="15">6 repos</text>
+  <text x="780" y="90" fill="#e2e8f0" font-size="15">5 repos</text>
 
-  <text x="45" y="117" fill="#e2e8f0" font-size="16">Java</text>
+  <text x="45" y="117" fill="#e2e8f0" font-size="16">JavaScript</text>
   <rect x="250" y="101" width="500" height="13" rx="6" fill="#252b45"/>
-  <rect x="250" y="101" width="83.33333333333333" height="13" rx="6" fill="#a78bfa"/>
-  <text x="780" y="117" fill="#e2e8f0" font-size="15">1 repos</text>
+  <rect x="250" y="101" width="200" height="13" rx="6" fill="#a78bfa"/>
+  <text x="780" y="117" fill="#e2e8f0" font-size="15">2 repos</text>
 
-  <text x="45" y="144" fill="#e2e8f0" font-size="16">JavaScript</text>
+  <text x="45" y="144" fill="#e2e8f0" font-size="16">Java</text>
   <rect x="250" y="128" width="500" height="13" rx="6" fill="#252b45"/>
-  <rect x="250" y="128" width="83.33333333333333" height="13" rx="6" fill="#a78bfa"/>
+  <rect x="250" y="128" width="100" height="13" rx="6" fill="#a78bfa"/>
   <text x="780" y="144" fill="#e2e8f0" font-size="15">1 repos</text>
 
 </svg>
